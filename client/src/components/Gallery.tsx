@@ -35,7 +35,84 @@ interface GalleryImage {
   category: string;
 }
 
-const galleryImages: GalleryImage[] = [
+// Product showcase images from craveteakshowcase folder
+const showcaseImages: GalleryImage[] = [
+  { id: 15, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.04 PM (1).jpeg", alt: "Handcrafted furniture showcase", title: "Premium Wood Collection", category: "Products" },
+  { id: 16, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.04 PM.jpeg", alt: "Luxury furniture piece", title: "Artisan Craftsmanship", category: "Products" },
+  { id: 17, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.05 PM (1).jpeg", alt: "Elegant wooden furniture", title: "Designer Collection", category: "Products" },
+  { id: 18, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.05 PM (2).jpeg", alt: "Traditional woodwork", title: "Heritage Designs", category: "Products" },
+  { id: 19, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.05 PM.jpeg", alt: "Modern furniture showcase", title: "Contemporary Style", category: "Products" },
+  { id: 20, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.06 PM (1).jpeg", alt: "Handcrafted wood piece", title: "Master Crafted", category: "Products" },
+  { id: 21, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.06 PM (2).jpeg", alt: "Premium furniture item", title: "Luxury Series", category: "Products" },
+  { id: 22, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.06 PM.jpeg", alt: "Wooden furniture detail", title: "Fine Details", category: "Products" },
+  { id: 23, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.07 PM (1).jpeg", alt: "Crafted furniture piece", title: "Signature Collection", category: "Products" },
+  { id: 24, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.07 PM (2).jpeg", alt: "Elegant wood design", title: "Elegant Crafts", category: "Products" },
+  { id: 25, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.07 PM.jpeg", alt: "Furniture showcase", title: "Showcase Series", category: "Products" },
+  { id: 26, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.08 PM (1).jpeg", alt: "Premium woodwork", title: "Premium Range", category: "Products" },
+  { id: 27, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.08 PM (2).jpeg", alt: "Handcrafted item", title: "Handcrafted Series", category: "Products" },
+  { id: 28, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.08 PM.jpeg", alt: "Designer furniture", title: "Designer Line", category: "Products" },
+  { id: 29, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.09 PM (1).jpeg", alt: "Luxury wood furniture", title: "Luxury Edition", category: "Products" },
+  { id: 30, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.09 PM (2).jpeg", alt: "Traditional craft", title: "Traditional Art", category: "Products" },
+  { id: 31, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.09 PM.jpeg", alt: "Modern woodwork", title: "Modern Classics", category: "Products" },
+  { id: 32, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.10 PM (1).jpeg", alt: "Crafted furniture", title: "Crafted Excellence", category: "Products" },
+  { id: 33, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.10 PM (2).jpeg", alt: "Wooden masterpiece", title: "Wooden Masterpiece", category: "Products" },
+  { id: 34, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.10 PM (3).jpeg", alt: "Furniture detail", title: "Detail Perfection", category: "Products" },
+  { id: 35, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.10 PM.jpeg", alt: "Elegant design", title: "Elegant Designs", category: "Products" },
+  { id: 36, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.11 PM (1).jpeg", alt: "Premium collection", title: "Premium Selection", category: "Products" },
+  { id: 37, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.11 PM (2).jpeg", alt: "Handcrafted excellence", title: "Excellence Collection", category: "Products" },
+  { id: 38, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.11 PM (3).jpeg", alt: "Designer piece", title: "Designer Showcase", category: "Products" },
+  { id: 39, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.11 PM (4).jpeg", alt: "Luxury series", title: "Luxury Showcase", category: "Products" },
+  { id: 40, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.11 PM (5).jpeg", alt: "Traditional design", title: "Traditional Elegance", category: "Products" },
+  { id: 41, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.11 PM (6).jpeg", alt: "Modern craft", title: "Modern Heritage", category: "Products" },
+  { id: 42, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.11 PM (7).jpeg", alt: "Crafted detail", title: "Crafted Beauty", category: "Products" },
+  { id: 43, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.11 PM.jpeg", alt: "Wooden elegance", title: "Wooden Elegance", category: "Products" },
+  { id: 44, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.12 PM (1).jpeg", alt: "Fine furniture", title: "Fine Collection", category: "Products" },
+  { id: 45, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.12 PM (2).jpeg", alt: "Signature series", title: "Signature Pieces", category: "Products" },
+  { id: 46, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.12 PM (3).jpeg", alt: "Elegant craft", title: "Elegant Furniture", category: "Products" },
+  { id: 47, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.12 PM (4).jpeg", alt: "Premium design", title: "Premium Designs", category: "Products" },
+  { id: 48, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.12 PM (5).jpeg", alt: "Handcrafted beauty", title: "Handcrafted Beauty", category: "Products" },
+  { id: 49, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.12 PM.jpeg", alt: "Designer craft", title: "Designer Crafts", category: "Products" },
+  { id: 50, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.13 PM (1).jpeg", alt: "Luxury design", title: "Luxury Furniture", category: "Products" },
+  { id: 51, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.13 PM (2).jpeg", alt: "Traditional craft", title: "Traditional Pieces", category: "Products" },
+  { id: 52, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.13 PM (3).jpeg", alt: "Modern design", title: "Modern Collection", category: "Products" },
+  { id: 53, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.13 PM (4).jpeg", alt: "Crafted item", title: "Crafted Items", category: "Products" },
+  { id: 54, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.13 PM (5).jpeg", alt: "Wooden art", title: "Wooden Artistry", category: "Products" },
+  { id: 55, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.13 PM (6).jpeg", alt: "Fine detail", title: "Fine Detailing", category: "Products" },
+  { id: 56, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.13 PM (7).jpeg", alt: "Elegant piece", title: "Elegant Pieces", category: "Products" },
+  { id: 57, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.13 PM.jpeg", alt: "Premium craft", title: "Premium Crafts", category: "Products" },
+  { id: 58, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.14 PM (1).jpeg", alt: "Handcrafted design", title: "Handcrafted Designs", category: "Products" },
+  { id: 59, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.14 PM (2).jpeg", alt: "Designer furniture", title: "Designer Collection", category: "Products" },
+  { id: 60, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.14 PM.jpeg", alt: "Luxury craft", title: "Luxury Crafts", category: "Products" },
+  { id: 61, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.15 PM (1).jpeg", alt: "Traditional piece", title: "Traditional Works", category: "Products" },
+  { id: 62, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.15 PM (2).jpeg", alt: "Modern furniture", title: "Modern Furniture", category: "Products" },
+  { id: 63, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.15 PM (3).jpeg", alt: "Crafted design", title: "Crafted Designs", category: "Products" },
+  { id: 64, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.15 PM.jpeg", alt: "Wooden craft", title: "Wooden Crafts", category: "Products" },
+  { id: 65, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.16 PM (1).jpeg", alt: "Fine furniture", title: "Fine Furniture", category: "Products" },
+  { id: 66, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.16 PM (2).jpeg", alt: "Elegant design", title: "Elegant Collection", category: "Products" },
+  { id: 67, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.16 PM.jpeg", alt: "Premium piece", title: "Premium Pieces", category: "Products" },
+  { id: 68, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.17 PM (1).jpeg", alt: "Handcrafted art", title: "Handcrafted Art", category: "Products" },
+  { id: 69, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.17 PM (2).jpeg", alt: "Designer item", title: "Designer Items", category: "Products" },
+  { id: 70, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.17 PM (3).jpeg", alt: "Luxury item", title: "Luxury Items", category: "Products" },
+  { id: 71, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.17 PM.jpeg", alt: "Traditional furniture", title: "Traditional Range", category: "Products" },
+  { id: 72, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.18 PM (1).jpeg", alt: "Modern craft", title: "Modern Crafts", category: "Products" },
+  { id: 73, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.18 PM (2).jpeg", alt: "Crafted furniture", title: "Crafted Range", category: "Products" },
+  { id: 74, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.18 PM.jpeg", alt: "Wooden design", title: "Wooden Designs", category: "Products" },
+  { id: 75, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.19 PM (1).jpeg", alt: "Fine craft", title: "Fine Crafts", category: "Products" },
+  { id: 76, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.19 PM (2).jpeg", alt: "Elegant furniture", title: "Elegant Range", category: "Products" },
+  { id: 77, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.19 PM.jpeg", alt: "Premium furniture", title: "Premium Range", category: "Products" },
+  { id: 78, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.20 PM (1).jpeg", alt: "Handcrafted piece", title: "Handcrafted Range", category: "Products" },
+  { id: 79, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.20 PM.jpeg", alt: "Designer design", title: "Designer Range", category: "Products" },
+  { id: 80, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.21 PM (1).jpeg", alt: "Luxury furniture", title: "Luxury Range", category: "Products" },
+  { id: 81, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.21 PM.jpeg", alt: "Traditional item", title: "Traditional Items", category: "Products" },
+  { id: 82, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.22 PM (1).jpeg", alt: "Modern piece", title: "Modern Pieces", category: "Products" },
+  { id: 83, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.22 PM (2).jpeg", alt: "Crafted craft", title: "Crafted Collection", category: "Products" },
+  { id: 84, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.22 PM.jpeg", alt: "Wooden furniture", title: "Wooden Collection", category: "Products" },
+  { id: 85, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.23 PM (1).jpeg", alt: "Fine design", title: "Fine Designs", category: "Products" },
+  { id: 86, src: "/showcase/WhatsApp Image 2025-11-24 at 7.33.23 PM.jpeg", alt: "Complete showcase", title: "Showcase Complete", category: "Products" },
+];
+
+// Original gallery images
+const originalGalleryImages: GalleryImage[] = [
   { id: 1, src: sofaImage, alt: "Traditional Sagwan sofa set", title: "Maharaja Sofa Set", category: "Living Room" },
   { id: 2, src: livingRoomImage, alt: "Furnished living room", title: "Elegant Living Space", category: "Lifestyle" },
   { id: 3, src: diningImage, alt: "Sagwan dining table set", title: "Royal Dining Collection", category: "Dining Room" },
@@ -52,6 +129,8 @@ const galleryImages: GalleryImage[] = [
   { id: 14, src: showroomImage, alt: "Furniture showroom", title: "Our Showroom", category: "Lifestyle" },
 ];
 
+// Combine all gallery images
+const galleryImages: GalleryImage[] = [...originalGalleryImages, ...showcaseImages];
 export function Gallery() {
   const [lightboxImage, setLightboxImage] = useState<GalleryImage | null>(null);
   const [swiperInstance, setSwiperInstance] = useState<SwiperType | null>(null);
@@ -68,8 +147,8 @@ export function Gallery() {
             Our Gallery
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-            Browse through our collection of handcrafted furniture, detail shots,
-            and beautifully furnished spaces.
+            Browse through our extensive collection of 86+ handcrafted furniture pieces, 
+            showcasing exquisite craftsmanship, intricate details, and beautifully furnished spaces.
           </p>
         </div>
 
